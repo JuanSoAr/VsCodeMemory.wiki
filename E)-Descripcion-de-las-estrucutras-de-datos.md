@@ -1,1 +1,1 @@
-a
+Se utiliza una **lista enlazada** en la cual guardamos información importante de los **VsPointers** generados,con lo cual recorriendo esta podemos obtener información de un **VsPointer específico ya sea su **posición de memoria**, su **ID** o el ***tipo de dato** o su **valor**.
